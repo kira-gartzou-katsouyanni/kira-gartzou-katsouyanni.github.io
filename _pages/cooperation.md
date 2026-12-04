@@ -7,17 +7,13 @@ header:
 author_profile: true
 ---
 
-## Book manuscript
+## Book 
 
-Cooperation among economic actors is a key ingredient for inclusive growth and innovation across the Global North and South: it can help left-behind areas recover their dynamism; middle-income regions move upmarket; and low-income regions become exporters. Yet, we know strikingly little about how to create cooperation in institutionally weak, low-trust contexts. 
+Cooperation among economic actors is foundational to inclusive growth and innovation across the Global North and South: it can help left-behind areas regain dynamism, middle-income regions move upmarket, and low-income regions become exporters. Drawing on engaging case studies, this book reveals how boundary-spanning leadership and well-designed public policies can overcome the obstacles to cooperation in low-trust, institutionally weak environments. How do local leaders address the collective action problems and cognitive obstacles to cooperation that local stakeholders face? In what kinds of places are local leaders most likely to emerge? How can public policies at the domestic and international levels make it easier for economic actors to define and implement their own collective goals? In tackling these questions, Cooperation Against the Odds offers scholars and practitioners of inclusive growth a novel overview of cooperation as an underexplored pathway to economic prosperity amid widening geographical inequalities worldwide. 
 
-My book *Cooperation against the Odds* provides one of the first accounts of how economic actors start working together to address challenges that they face in common in adverse circumstances. Drawing on four pairs of matching case studies in the wine, spice, niche tourism, and mass tourism sectors, it explains the puzzling creation of cooperation for upgrading within an unlikely setting, namely Greece shortly before and during the financial crisis. 
+This book is in production and [will come out](https://www.cambridge.org/core/books/cooperation-against-the-odds/A6877523C2C74B27E6E28D7064781D23) with the Business and Public Policy series of *Cambridge University Press* in March 2027.
 
-The book shows that cooperation against the odds emerges through a combination of boundary-spanning local leadership and facilitative policy instruments, which can be made available in surprising ways even in the least likely environments. How, exactly, do local leaders help overcome the collective action problems and cognitive obstacles to cooperation that firms face in their area? Who becomes a local leader and in what kinds of places are such actors more likely to be found? How can public policies make it easier for firms to define and implement their own collective goals? Can supranational entities like the European Union help provide facilitative policies in countries that lack domestic coordinating institutions? 
-
-In tackling these questions, the book bridges scholarship in comparative political economy, international political economy, and regional studies, addressing the blind spots of each. It sheds light on cooperation as a pathway to economic prosperity that is understood little compared to the more familiar strategies of liberalization and top-down state intervention. This pathway is becoming more important than ever as the green transition, the need for climate adaptation, and changing geopolitical dynamics pose growing challenges to regional economic resilience, creating an ever more pressing need to foster inclusive growth in places facing institutional weaknesses. 
-
-The book is under contract by *Cambridge University Press* and is expected to appear in the *Business and Politics* series in the first half of 2027.
+![](/images/cover.png)
 
 ## Full-length journal articles
 
